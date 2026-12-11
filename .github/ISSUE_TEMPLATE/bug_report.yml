@@ -1,0 +1,38 @@
+name: Bug report
+description: Something does not work as expected.
+labels: ['type: bug']
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Load ...
+        3. Press ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+      placeholder: Chrome 140 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: keyboard
+    attributes:
+      label: MIDI keyboard and connection
+      placeholder: Yamaha PSR-E433 over USB
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra context
+      description: Console errors, screenshots, the MIDI file if you are allowed to share it.

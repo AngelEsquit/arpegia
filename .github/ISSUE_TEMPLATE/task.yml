@@ -1,0 +1,19 @@
+name: Task
+description: Maintenance, docs, CI or refactoring work.
+labels: ['type: chore']
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Task
+      description: What needs to be done and why.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      placeholder: |
+        - [ ] ...
+    validations:
+      required: true
